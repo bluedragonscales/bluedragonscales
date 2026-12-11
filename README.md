@@ -4,6 +4,4 @@ Hello, my name is Kyla Karnoski. My programming education started with front-end
 
 ------------
 
-##
-
-[CompTIA Tech+ Cert](https://www.credly.com/badges/6246b035-badb-4da5-a690-473e0bcc4061/public_url)
+##![CompTIA Tech+ Cert](https://www.credly.com/badges/6246b035-badb-4da5-a690-473e0bcc4061/public_url)
